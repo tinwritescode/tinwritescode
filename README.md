@@ -92,11 +92,11 @@ Fuji canvas studio.
 <!--START_SECTION:waka-->
 
 ```txt
-Typescript     5 hrs 59 mins         ██████▓░░░░░░░░░░░░░░░░░░   26.34 %
-Markdown       5 hrs 40 mins         ██████▒░░░░░░░░░░░░░░░░░░   24.98 %
-Pawn           4 hrs 7 mins          ████▓░░░░░░░░░░░░░░░░░░░░   18.12 %
-Javascript     1 hrs 35 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   07.00 %
-Povray         0 hrs 57 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.17 %
+Typescript     7 hrs 34 mins         ██████▓░░░░░░░░░░░░░░░░░░   26.26 %
+Markdown       6 hrs 57 mins         ██████░░░░░░░░░░░░░░░░░░░   24.07 %
+Pawn           4 hrs 45 mins         ████░░░░░░░░░░░░░░░░░░░░░   16.49 %
+Povray         2 hrs 25 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.39 %
+Javascript     1 hrs 40 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.78 %
 ```
 
 <!--END_SECTION:waka-->
